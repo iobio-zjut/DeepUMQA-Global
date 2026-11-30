@@ -27,7 +27,7 @@ To run this project, you need the following dependencies installed **(or use the
 - **ProteinMPNN** ([GitHub](https://github.com/dauparas/ProteinMPNN)) | [MIT](https://opensource.org/license/mit)  
   - Installed in a conda environment named `MPNN`
  
-**Download [Singularity container](https://zenodo.org/api/records/19888061/draft/files/DeepUMQAGlobal.sif/content) (container size: 6.64 GB).**
+**Download [Singularity container](https://zenodo.org/records/19888061/files/DeepUMQAGlobal.sif) (container size: 6.64 GB).**
  
 ### **📥 Data Preparation (Required)**
 
